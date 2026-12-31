@@ -1,3 +1,7 @@
+Version 4.0.2
+    - Security: Upgraded the development dependencies filelock (4.7.0) and pyyaml (6.0.5) to resolve Dependabot and Snyk advisories. The published package has no runtime dependencies, so installations of 4.0.1 are not affected.
+    - Maintenance: Removed the unused setuptools dependency from the test extra.
+
 Version 4.0.1
     - Fixed: Do not parse transport headers (TCP, UDP, ICMP) on non-first IP fragments (IPv4 frag_offset != 0 or nonzero IPv6 fragment header offset), avoiding payload corruption and invalid checksum recalculation (#160).
     - Maintenance: Upgraded dev tooling dependencies (virtualenv 21.14.13, filelock 4.2.4, setuptools 84.2.1) and resolved Dependabot security advisories.
